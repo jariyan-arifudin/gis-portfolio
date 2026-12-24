@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jariyan Arifudin | Portofolio GIS, Penginderaan Jauh &amp; Pemetaan UAV</title>
+<meta name="description" content="Portofolio Jariyan Arifudin: proyek GIS, penginderaan jauh, pemetaan UAV, dan survei speleologi. Versi lengkap CV.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jariyan Arifudin | Portofolio GIS, Penginderaan Jauh &amp; Pemetaan UAV">
+<meta property="og:description" content="Proyek GIS, penginderaan jauh, pemetaan UAV, dan survei speleologi.">
+<meta name="twitter:card" content="summary">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');var l=localStorage.getItem('lang');if(l==='en')document.documentElement.lang='en'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#projects" data-i18n="skip">Lewati ke konten</a>
+<div class="wrap">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <h1 id="name"><span>Jariyan</span><span>Arifudin</span></h1>
+      <dl class="spec" id="spec"></dl>
+    </section>
+
+    <section class="sec" id="about" aria-labelledby="h-about">
+      <div class="sec-h under"><h2 id="h-about" data-i18n="secAbout">Di Balik Peta</h2></div>
+      <div class="about2">
+        <div class="ab-l">
+          <a class="portrait" id="portrait" href="assets/img/about/jariyan-portrait.jpg"></a>
+          <p class="ploc lbl" id="ploc"></p>
+          <div class="stats" id="stats"></div>
+        </div>
+        <div class="ab-r">
+          <div class="bio" id="bio"></div>
+          <div class="skills" id="skills"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="projects" aria-labelledby="h-projects">
+      <div class="sec-h"><h2 id="h-projects" data-i18n="secProjects">Atlas Proyek</h2><span class="lbl" id="count"></span></div>
+      <div class="filters" id="filters" role="group" data-i18n-attr="aria-label:filterAria"></div>
+      <div class="pj">
+        <div>
+          <div class="thead lbl" aria-hidden="true"><span data-i18n="thNo">No</span><span data-i18n="thProj">Proyek</span><span data-i18n="thYr">Tahun</span></div>
+          <div id="table"></div>
+        </div>
+        <aside class="mapcol">
+          <div class="mapbox"><div id="map" role="region" data-i18n-attr="aria-label:mapAria"></div></div>
+          <div class="mapcap" id="mapcap" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sec" id="archive-sec" aria-labelledby="h-archive">
+      <div class="archive" id="archive-wrap">
+        <h3 class="sub" id="h-archive"><span data-i18n="secArchive">Arsip Peta</span> <span class="ct" id="archive-ct"></span></h3>
+        <div class="filters" id="archive-filter" role="group"></div>
+        <div class="agrid" id="archive"></div>
+      </div>
+    </section>
+
+    <section class="sec" id="experience" aria-labelledby="h-exp">
+      <div class="sec-h"><h2 id="h-exp" data-i18n="secExperience">Rekam Jejak</h2></div>
+      <div class="tabs" id="exp-tabs" role="tablist" data-i18n-attr="aria-label:expAria"></div>
+      <div id="exp-panel" role="tabpanel"></div>
+    </section>
+
+    <section class="sec" id="certs" aria-labelledby="h-cert">
+      <div class="sec-h"><h2 id="h-cert" data-i18n="secCert">Kredensial</h2></div>
+      <h3 class="sub"><span data-i18n="subCert">Sertifikasi</span> <span class="ct" id="cert-ct"></span></h3>
+      <div class="certs" id="cert-grid"></div>
+      <h3 class="sub tsub"><span data-i18n="subTrain">Pelatihan</span> <span class="ct" id="train-ct"></span></h3>
+      <div class="filters" id="train-filter" role="group"></div>
+      <div class="certs tcards" id="train"></div>
+    </section>
+
+    <section class="sec" id="contact" aria-labelledby="h-contact">
+      <div class="sec-h"><h2 id="h-contact" data-i18n="secContact">Mari Terhubung</h2></div>
+      <p class="pitch" id="pitch"></p>
+      <div id="contact-rows"></div>
+    </section>
+  </main>
+  <footer class="ftr" id="site-footer"></footer>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
